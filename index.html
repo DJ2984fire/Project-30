@@ -1,0 +1,22 @@
+<html>
+    <body>
+        <p>You have to be above 18:</p>
+        <input id="id" type="number" min="18" max="300" required>
+
+        <button onclick="myFunction()">Ok</button>
+        <p id="result"></p>
+
+        <script>
+            function myFunction() {
+                var inpobj = document.getElementById("id");
+
+                if (inpobj.checkValidity()) {
+                    docuemnt.getElementById("result").innerHTML = "Input Ok";
+
+                } else {
+                    document.getElementById("result").innerHTML = inpobj.validationMessage;
+                }
+            }
+        </script>
+    </body>
+</html>
